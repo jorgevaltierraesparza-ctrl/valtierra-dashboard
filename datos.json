@@ -1,12 +1,12 @@
 {
   "modo": "SIMULACION",
   "capital_inicial": 200.0,
-  "saldo_usd": 195.90558269,
+  "saldo_usd": 194.39717584,
   "bitcoin": 0.0,
   "ethereum": 0.0,
-  "patrimonio_usd": 195.905583,
-  "rendimiento_pct": -2.0472,
-  "ganancia_realizada_usd": -4.094417,
+  "patrimonio_usd": 194.397176,
+  "rendimiento_pct": -2.8014,
+  "ganancia_realizada_usd": -5.602824,
   "operaciones": [
     {
       "tipo": "COMPRA",
@@ -196,13 +196,55 @@
       "comision": 0.019421921256264005,
       "neto_usd": 19.40249933500774,
       "ganancia_usd": -0.5975006649922605
+    },
+    {
+      "tipo": "COMPRA",
+      "estado": "CERRADA",
+      "fecha": "2026-12-13T02:24:32.810550+00:00",
+      "precio": 47862.0,
+      "cantidad_btc": 0.0004174501692365551,
+      "costo_total": 20.0,
+      "comision": 0.02,
+      "fecha_cierre": "2026-12-15T02:51:31.441749+00:00",
+      "precio_salida": 45447.0,
+      "ganancia_usd": -1.0471140272875417
+    },
+    {
+      "tipo": "VENTA",
+      "fecha": "2026-12-15T02:51:31.441749+00:00",
+      "precio": 45447.0,
+      "cantidad_btc": 0.000417450169,
+      "comision": 0.018971857830543,
+      "neto_usd": 18.95288597271246,
+      "ganancia_usd": -1.0471140272875417
+    },
+    {
+      "tipo": "COMPRA",
+      "estado": "CERRADA",
+      "fecha": "2026-12-17T19:22:29.643512+00:00",
+      "precio": 46144.0,
+      "cantidad_btc": 0.00043299237170596396,
+      "costo_total": 20.0,
+      "comision": 0.02,
+      "fecha_cierre": "2026-12-18T02:04:30.777856+00:00",
+      "precio_salida": 45170.0,
+      "ganancia_usd": -0.46129282220324086
+    },
+    {
+      "tipo": "VENTA",
+      "fecha": "2026-12-18T02:04:30.777856+00:00",
+      "precio": 45170.0,
+      "cantidad_btc": 0.000432992372,
+      "comision": 0.01955826544324,
+      "neto_usd": 19.53870717779676,
+      "ganancia_usd": -0.46129282220324086
     }
   ],
-  "ultima_actualizacion": "2026-12-04T23:33:32.983065+00:00",
+  "ultima_actualizacion": "2026-12-18T20:14:12.522316+00:00",
   "ultima_accion": "ESPERAR",
-  "motivo_espera": "Esperando recuperacion del precio",
-  "precio_maximo_btc": 64526.0,
-  "ultimo_precio_btc": 45117.0,
-  "caida_actual_pct": 30.0793,
+  "motivo_espera": "Esperando tendencia alcista",
+  "precio_maximo_btc": 61233.0,
+  "ultimo_precio_btc": 45592.0,
+  "caida_actual_pct": 25.5434,
   "caida_faltante_pct": 0.0
 }

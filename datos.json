@@ -261,11 +261,11 @@
       "ganancia_usd": -0.26711803174785587
     }
   ],
-  "ultima_actualizacion": "2026-12-21T02:41:49.610378+00:00",
+  "ultima_actualizacion": "2026-12-21T09:44:58.179767+00:00",
   "ultima_accion": "ESPERAR",
   "motivo_espera": "Proteccion activa: esperar 12 horas tras una perdida",
   "precio_maximo_btc": 50196.0,
-  "ultimo_precio_btc": 45878.0,
-  "caida_actual_pct": 8.6023,
+  "ultimo_precio_btc": 45422.0,
+  "caida_actual_pct": 9.5107,
   "caida_faltante_pct": 0.0
 }

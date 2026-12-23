@@ -1,12 +1,12 @@
 {
   "modo": "SIMULACION",
   "capital_inicial": 200.0,
-  "saldo_usd": 174.13005781,
-  "bitcoin": 0.000418534501,
+  "saldo_usd": 193.86095027,
+  "bitcoin": 0.0,
   "ethereum": 0.0,
-  "patrimonio_usd": 194.110058,
-  "rendimiento_pct": -2.945,
-  "ganancia_realizada_usd": -5.869942,
+  "patrimonio_usd": 193.86095,
+  "rendimiento_pct": -3.0695,
+  "ganancia_realizada_usd": -6.13905,
   "operaciones": [
     {
       "tipo": "COMPRA",
@@ -262,19 +262,31 @@
     },
     {
       "tipo": "COMPRA",
-      "estado": "ABIERTA",
+      "estado": "CERRADA",
       "fecha": "2026-12-22T21:31:05.091646+00:00",
       "precio": 47738.0,
       "cantidad_btc": 0.0004185345008169592,
       "costo_total": 20.0,
-      "comision": 0.02
+      "comision": 0.02,
+      "fecha_cierre": "2026-12-23T01:46:14.457391+00:00",
+      "precio_salida": 47190.0,
+      "ganancia_usd": -0.2691075409121879
+    },
+    {
+      "tipo": "VENTA",
+      "fecha": "2026-12-23T01:46:14.457391+00:00",
+      "precio": 47190.0,
+      "cantidad_btc": 0.000418534501,
+      "comision": 0.01975064310219,
+      "neto_usd": 19.730892459087812,
+      "ganancia_usd": -0.2691075409121879
     }
   ],
-  "ultima_actualizacion": "2026-12-22T21:31:05.091646+00:00",
-  "ultima_accion": "COMPRA",
+  "ultima_actualizacion": "2026-12-23T01:46:14.457391+00:00",
+  "ultima_accion": "VENTA",
   "motivo_espera": "Operacion ejecutada",
   "precio_maximo_btc": 50196.0,
-  "ultimo_precio_btc": 47738.0,
-  "caida_actual_pct": 4.8968,
+  "ultimo_precio_btc": 47190.0,
+  "caida_actual_pct": 5.9885,
   "caida_faltante_pct": 0.0
 }

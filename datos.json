@@ -303,11 +303,11 @@
       "ganancia_usd": 0.6838113984376477
     }
   ],
-  "ultima_actualizacion": "2026-12-30T02:42:28.706735+00:00",
+  "ultima_actualizacion": "2026-12-30T09:55:48.767872+00:00",
   "ultima_accion": "ESPERAR",
   "motivo_espera": "Esperando tendencia alcista",
   "precio_maximo_btc": 50071.0,
-  "ultimo_precio_btc": 48014.0,
-  "caida_actual_pct": 4.1082,
+  "ultimo_precio_btc": 48624.0,
+  "caida_actual_pct": 2.8899,
   "caida_faltante_pct": 0.0
 }
